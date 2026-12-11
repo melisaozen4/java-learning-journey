@@ -32,10 +32,7 @@ public class SayiSiralama {
         }
         else
            {
-               if (a >= b)
-               {
-                   System.out.print("siralamaniz: "+ c + ">=" + a + ">=" + b);
-               }
+               if (a >= b) System.out.print("siralamaniz: " + c + ">=" + a + ">=" + b);
                else
                {
                    System.out.print("siralamaniz: "+ c + ">=" + b + ">=" + a);
