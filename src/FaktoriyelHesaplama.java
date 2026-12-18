@@ -9,11 +9,13 @@ public class FaktoriyelHesaplama {
 
         System.out.print("faktoriyeli alinacak sayiyi giriniz: ");
         sayi = input.nextInt();
-
-        for(i=1;i<=sayi;i++){
-            sayac = sayac*i;
+        if (sayi<0){
+            System.out.print("negatif sayi girdiniz!!");
+        }else{
+            for(i=1;i<=sayi;i++){
+                sayac = sayac*i;
+            }
+            System.out.print("faktoriyel sonucu: "+sayac);
         }
-        System.out.print("faktoriyel sonucu: "+sayac);
-
     }
 }
